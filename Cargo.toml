@@ -1,0 +1,24 @@
+[package]
+name = "hermes-alexa-bridge"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Secure, self-hosted Rust bridge between Amazon Alexa and Hermes Agent"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/drayah/hermes-alexa-bridge"
+readme = "README.md"
+keywords = ["alexa", "hermes", "voice-assistant", "self-hosted", "rust"]
+categories = ["network-programming", "web-programming"]
+publish = false
+
+[dependencies]
+axum = "0.8"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+serde_json = "1"
+tower = { version = "0.5", features = ["util"] }
